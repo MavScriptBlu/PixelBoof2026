@@ -26,7 +26,7 @@
 
 ## Comments
 - Section headers look like CSS blocks: a divider line and a label.
-- Inline comments say WHY it's there and WHAT it does, in my voice.
+- Inline comments say why it's there and what it does, in my voice.
 - 1-2 lines each, 3 at the very most.
 
 ## Look and feel
